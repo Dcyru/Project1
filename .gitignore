@@ -1,0 +1,12 @@
+# Build directories
+build/
+*.o
+*.bin
+
+# IDE files
+.vscode/
+*.swp
+
+# Yocto temp
+tmp/
+downloads/
